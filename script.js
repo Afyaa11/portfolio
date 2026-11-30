@@ -321,3 +321,46 @@ document.addEventListener('DOMContentLoaded', () => {
         if (event.key === 'Escape') closeCertModal();
     });
 });
+
+
+// ==========================================
+// FINNEX 2026 - Image Gallery & Certificate
+// ==========================================
+
+function openFinnexModal(imageSrc) {
+    const modal = document.getElementById('finnexModal');
+    const image = document.getElementById('finnexModalImage');
+
+    if (!modal || !image) return;
+
+    image.src = imageSrc;
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeFinnexModal() {
+    const modal = document.getElementById('finnexModal');
+
+    if (!modal || !modal.classList.contains('show')) return;
+
+    modal.classList.remove('show');
+    document.body.style.overflow = '';
+}
+
+// Close when clicking outside the image
+
+window.addEventListener('click', (event) => {
+    const modal = document.getElementById('finnexModal');
+
+    if (event.target === modal) {
+        closeFinnexModal();
+    }
+});
+
+// Close using Escape
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+        closeFinnexModal();
+    }
+});
