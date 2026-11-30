@@ -1091,3 +1091,9 @@ html[lang="ar"] .finnex-close-btn {
     }
 }
 
+.finnex-poster-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+}
