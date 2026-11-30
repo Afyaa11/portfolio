@@ -863,3 +863,231 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
         scroll-behavior: auto !important;
     }
 }
+
+
+/* ==========================================
+   FINNEX 2026 - Award Winning Project
+   ========================================== */
+
+.project-finnex {
+    gap: 8px;
+    min-width: 0;
+}
+
+/* Award Label */
+
+.finnex-award {
+    display: inline-block;
+    width: fit-content;
+    background: rgba(184, 147, 67, 0.10);
+    color: var(--accent-gold);
+    border: 1px solid rgba(184, 147, 67, 0.30);
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+/* Challenge & Date */
+
+.finnex-date {
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Project Statistics */
+
+.finnex-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 8px 0 15px;
+}
+
+.finnex-stat {
+    background: rgba(184, 147, 67, 0.06);
+    border: 1px solid rgba(184, 147, 67, 0.20);
+    border-radius: 12px;
+    padding: 15px 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.finnex-stat strong {
+    color: var(--accent-gold);
+    font-size: 1.6rem;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.finnex-stat span {
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+
+/* Exhibition Gallery */
+
+.finnex-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 5px 0 12px;
+}
+
+.finnex-photo {
+    display: block;
+    width: 100%;
+    height: 150px;
+    padding: 0;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: zoom-in;
+}
+
+.finnex-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.finnex-photo:hover img {
+    transform: scale(1.07);
+}
+
+.finnex-photo:hover {
+    border-color: var(--accent-gold);
+}
+
+/* Project Buttons */
+
+.finnex-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.finnex-poster-btn {
+    width: 100%;
+    padding: 10px;
+    border: 1.5px solid var(--accent-gold);
+    border-radius: 10px;
+    background: transparent;
+    color: var(--accent-gold);
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.finnex-poster-btn:hover {
+    background: var(--accent-gold);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Image Modal */
+
+.finnex-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    padding: 25px;
+    align-items: center;
+    justify-content: center;
+}
+
+.finnex-modal.show {
+    display: flex;
+    animation: fadeIn 0.3s ease;
+}
+
+.finnex-modal-content {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1000px;
+    width: 100%;
+    animation: zoomIn 0.35s ease;
+}
+
+.finnex-modal-content img {
+    max-width: 100%;
+    max-height: 82vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.finnex-close-btn {
+    position: absolute;
+    top: -38px;
+    right: 0;
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 34px;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.finnex-close-btn:hover {
+    color: var(--accent-gold);
+}
+
+/* Arabic Version */
+
+html[lang="ar"] .finnex-close-btn {
+    right: auto;
+    left: 0;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .project-finnex {
+        padding: 20px;
+    }
+
+    .finnex-photo {
+        height: 130px;
+    }
+
+    .finnex-stat strong {
+        font-size: 1.4rem;
+    }
+
+    .finnex-award {
+        font-size: 0.75rem;
+    }
+
+    .finnex-modal {
+        padding: 15px;
+    }
+
+    .finnex-modal-content img {
+        max-height: 75vh;
+    }
+}
+
