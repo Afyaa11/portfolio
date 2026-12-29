@@ -1,5 +1,5 @@
 /* ==========================================
-   1. المتغيرات والضبط الافتراضي (English / LTR First)
+1. المتغيرات والضبط الافتراضي (English / LTR First)
    ========================================== */
 :root {
     --bg-color: #FAF8F5;
@@ -7,11 +7,19 @@
     --text-color: #1F2A44;
     --text-muted: #4B5563;
     --accent-gold: #B89343;
+    --accent-gold-hover: #9E7B32;
+    --accent-soft: rgba(184, 147, 67, 0.12);
     --nav-bg: rgba(250, 248, 245, 0.85);
     --border-color: rgba(31, 42, 68, 0.12);
+    --shadow-sm: 0 4px 20px rgba(31, 42, 68, 0.04);
+    --shadow-md: 0 10px 25px rgba(184, 147, 67, 0.22);
+    --font-en: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-ar: 'Tajawal', system-ui, -apple-system, sans-serif;
 }
 
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -24,28 +32,48 @@ html, body {
     text-align: left;
     background-color: var(--bg-color);
     color: var(--text-color);
-    font-family: 'Tajawal', sans-serif;
+    font-family: var(--font-en);
     line-height: 1.6;
+    font-variant-numeric: tabular-nums;
 }
 
 /* ==========================================
-   2. التحكم بالاتجاهات (اللغات)
+2. التحكم بالاتجاهات والخطوط (اللغات)
    ========================================== */
 
 /* عند تفعيل اللغة العربية */
 html[lang="ar"],
+html[dir="rtl"],
 body.ar-mode {
     direction: rtl !important;
     text-align: right !important;
+    font-family: var(--font-ar) !important;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] .btn,
+html[lang="ar"] .nav-links a,
+body.ar-mode h1,
+body.ar-mode h2,
+body.ar-mode h3,
+body.ar-mode .btn,
+body.ar-mode .nav-links a {
+    font-family: var(--font-ar);
 }
 
 /* محاذاة عناصر العربية */
 html[lang="ar"] .project-card,
 html[lang="ar"] .project-card h3,
 html[lang="ar"] .project-desc,
+html[lang="ar"] .cert-card,
+html[lang="ar"] .cert-card h3,
 body.ar-mode .project-card,
 body.ar-mode .project-card h3,
-body.ar-mode .project-desc {
+body.ar-mode .project-desc,
+body.ar-mode .cert-card,
+body.ar-mode .cert-card h3 {
     text-align: right !important;
 }
 
@@ -56,7 +84,7 @@ body.ar-mode .project-header-type {
 }
 
 /* ==========================================
-   3. النافبار (الهيدر)
+3. النافبار (الهيدر)
    ========================================== */
 .navbar {
     position: fixed;
@@ -135,12 +163,12 @@ body.ar-mode .project-header-type {
 }
 
 .lang-btn:hover {
-    opacity: 0.9;
+    background: var(--accent-gold-hover) !important;
     transform: scale(1.05);
 }
 
 /* ==========================================
-   4. الهيرو والأقسام
+4. الهيرو والأقسام
    ========================================== */
 .hero {
     min-height: 100vh;
@@ -152,7 +180,7 @@ body.ar-mode .project-header-type {
 }
 
 .badge-tag {
-    background: rgba(184, 147, 67, 0.12);
+    background: var(--accent-soft);
     color: var(--accent-gold);
     padding: 6px 16px;
     border-radius: 20px;
@@ -206,7 +234,7 @@ body.ar-mode .project-header-type {
 
 .btn-cv {
     border: 2px solid var(--accent-gold);
-    background: rgba(184, 147, 67, 0.1);
+    background: var(--accent-soft);
     color: var(--text-color);
 }
 
@@ -214,12 +242,12 @@ body.ar-mode .project-header-type {
     background: var(--accent-gold);
     color: #ffffff;
     transform: translateY(-3px);
-    box-shadow: 0 10px 20px rgba(184, 147, 67, 0.25);
+    box-shadow: var(--shadow-md);
 }
 
 .btn:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 20px rgba(184, 147, 67, 0.2);
+    box-shadow: var(--shadow-md);
 }
 
 section {
@@ -247,7 +275,7 @@ section {
     padding: 30px;
     border-radius: 20px;
     border: 1px solid var(--border-color);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    box-shadow: var(--shadow-sm);
     transition: 0.4s ease;
     opacity: 1 !important;
     transform: translateY(0) !important;
@@ -259,7 +287,66 @@ section {
 }
 
 /* ==========================================
-   5. كروت المشاريع
+4.5 الشهادات والاعتمادات
+   ========================================== */
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.cert-card {
+    background: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.cert-card:hover {
+    transform: translateY(-6px) !important;
+    border-color: var(--accent-gold) !important;
+}
+
+.cert-card h3 {
+    color: var(--accent-gold) !important;
+    font-size: 1.25rem !important;
+    font-weight: 800 !important;
+    margin: 6px 0 8px;
+}
+
+.cert-card .project-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 11px 0;
+    background-color: var(--accent-gold) !important;
+    color: #ffffff !important;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(184, 147, 67, 0.2);
+    transition: all 0.3s ease;
+    margin-top: auto;
+}
+
+.cert-card .project-btn:hover {
+    background-color: var(--accent-gold-hover) !important;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+5. كروت المشاريع
    ========================================== */
 .projects-grid {
     display: grid;
@@ -281,7 +368,7 @@ section {
     justify-content: space-between;
     height: auto !important;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    box-shadow: var(--shadow-sm);
     opacity: 1 !important;
     transform: translateY(0) !important;
 }
@@ -379,7 +466,7 @@ section {
 
 .project-card .project-btn:hover,
 .project-card .pbi-btn:hover {
-    background-color: #a07f38 !important;
+    background-color: var(--accent-gold-hover) !important;
     color: #ffffff !important;
     transform: translateY(-2px) !important;
     box-shadow: 0 6px 15px rgba(184, 147, 67, 0.3);
@@ -405,7 +492,7 @@ section {
 }
 
 /* ==========================================
-   6. النافذة المنبثقة للشهادات
+6. النافذة المنبثقة للشهادات
    ========================================== */
 .cert-modal {
     display: none;
@@ -453,6 +540,8 @@ section {
     position: absolute;
     top: -40px;
     right: 0;
+    background: transparent;
+    border: none;
     color: #ffffff;
     font-size: 32px;
     font-weight: bold;
@@ -467,7 +556,7 @@ section {
 }
 
 /* ==========================================
-   7. التواصل وتنسيق الأزرار
+7. التواصل وتنسيق الأزرار
    ========================================== */
 .contact-section {
     text-align: center;
@@ -531,7 +620,7 @@ footer {
 }
 
 /* ==========================================
-   8. استجابة الجوال (Media Query)
+8. استجابة الجوال (Media Query)
    ========================================== */
 @media (max-width: 768px) {
     .navbar {
@@ -604,36 +693,35 @@ footer {
         min-height: 70px !important;
     }
 }
+
 /* تنزيل صورة البزل وتقريبها من العنوان */
 .contact-section .puzzle-img {
-    width: 450px !important;              /* الحجم الممتاز */
+    width: 450px !important;
     max-width: 90% !important;
     height: auto !important;
     display: block !important;
-    margin-top: 60px !important;         /* تنزيل الصورة لأسفل */
-    margin-bottom: -35px !important;      /* سحب العنوان لأعلى باتجاه الصورة */
+    margin-top: 60px !important;
+    margin-bottom: -35px !important;
     margin-left: auto !important;
     margin-right: auto !important;
     object-fit: contain !important;
 }
 
-/* إزالة أي مساحة زائدة فوق العنوان */
 .contact-section .section-title {
     margin-top: 0 !important;
     padding-top: 0 !important;
 }
 
-/* التناسق على الجوال */
 @media (max-width: 768px) {
     .contact-section .puzzle-img {
         width: 350px !important;
-        margin-top: 50px !important;     /* مسافة تنزيل مناسبة للشاشة الصغيرة */
+        margin-top: 50px !important;
         margin-bottom: -50px !important;
     }
 }
 
 /* ==========================================
-   9. الإضافات التفاعلية الجديدة
+9. الإضافات التفاعلية الجديدة
    ========================================== */
 
 /* ---------- الوضع الليلي ---------- */
@@ -643,10 +731,15 @@ body.dark-mode {
     --text-color: #EDE9E2;
     --text-muted: #A9B0BD;
     --accent-gold: #D4AF5E;
+    --accent-gold-hover: #E2C278;
+    --accent-soft: rgba(212, 175, 94, 0.14);
     --nav-bg: rgba(18, 22, 31, 0.85);
     --border-color: rgba(237, 233, 226, 0.12);
+    --shadow-sm: 0 6px 24px rgba(0, 0, 0, 0.28);
+    --shadow-md: 0 12px 30px rgba(212, 175, 94, 0.2);
 }
-html, body, .navbar, .skill-card, .project-card, footer {
+
+html, body, .navbar, .skill-card, .project-card, .cert-card, footer {
     transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
 }
 
@@ -682,7 +775,6 @@ html, body, .navbar, .skill-card, .project-card, footer {
 }
 html[dir="rtl"] .scroll-progress { left: auto; right: 0; }
 
-/* النافبار تصير أوضح بعد التمرير */
 .navbar.scrolled {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
 }
@@ -710,7 +802,7 @@ html[dir="rtl"] .scroll-progress { left: auto; right: 0; }
     margin-top: 10px;
     font-size: 1.05rem;
     color: var(--text-muted);
-    min-height: 1.8em;   /* يمنع اهتزاز الصفحة أثناء الكتابة */
+    min-height: 1.8em;
 }
 .typed-text {
     color: var(--text-color);
@@ -766,14 +858,16 @@ html[dir="rtl"] .scroll-progress { left: auto; right: 0; }
 }
 
 /* ---------- ميلان الكروت + لمعة تتبع الماوس ---------- */
-.skill-card, .project-card { position: relative; overflow: hidden; }
+.skill-card, .project-card, .cert-card { position: relative; overflow: hidden; }
 .skill-card.tilting,
-.project-card.tilting {
+.project-card.tilting,
+.cert-card.tilting {
     transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px) !important;
     transition: transform 0.1s ease-out, border-color 0.3s !important;
 }
 .skill-card::before,
-.project-card::before {
+.project-card::before,
+.cert-card::before {
     content: '';
     position: absolute;
     inset: 0;
@@ -783,7 +877,8 @@ html[dir="rtl"] .scroll-progress { left: auto; right: 0; }
     pointer-events: none;
 }
 .skill-card.tilting::before,
-.project-card.tilting::before { opacity: 1; }
+.project-card.tilting::before,
+.cert-card.tilting::before { opacity: 1; }
 
 /* ---------- زر العودة للأعلى ---------- */
 .back-to-top {
@@ -829,7 +924,6 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
-/* زر النسخ يرث خط الصفحة */
 .copy-email-btn { font-family: inherit; cursor: pointer; }
 
 /* ---------- حركة فتح نافذة الشهادة ---------- */
@@ -855,7 +949,6 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
     .lang-btn { padding: 5px 10px !important; font-size: 0.7rem !important; }
 }
 
-/* احترام خيار "تقليل الحركة" في جهاز الزائر */
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
         animation: none !important;
@@ -864,17 +957,13 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
     }
 }
 
-
 /* ==========================================
    FINNEX 2026 - Award Winning Project
    ========================================== */
-
 .project-finnex {
     gap: 8px;
     min-width: 0;
 }
-
-/* Award Label */
 
 .finnex-award {
     display: inline-block;
@@ -890,16 +979,12 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
     margin-bottom: 5px;
 }
 
-/* Challenge & Date */
-
 .finnex-date {
     color: var(--text-muted);
     font-size: 0.78rem;
     font-weight: 600;
     margin-bottom: 8px;
 }
-
-/* Project Statistics */
 
 .finnex-stats {
     display: grid;
@@ -932,8 +1017,6 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
     line-height: 1.5;
     margin-top: 6px;
 }
-
-/* Exhibition Gallery */
 
 .finnex-gallery {
     display: grid;
@@ -970,8 +1053,6 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
     border-color: var(--accent-gold);
 }
 
-/* Project Buttons */
-
 .finnex-actions {
     display: flex;
     flex-direction: column;
@@ -980,17 +1061,21 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
 }
 
 .finnex-poster-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 100%;
-    padding: 10px;
-    border: 1.5px solid var(--accent-gold);
+    padding: 10px 14px;
+    border: 1.5px solid var(--accent-gold) !important;
     border-radius: 10px;
-    background: transparent;
+    background: var(--accent-soft);
     color: var(--accent-gold);
     font-family: inherit;
     font-size: 0.9rem;
     font-weight: 700;
-    cursor: pointer;
+    text-decoration: none !important;
     transition: all 0.3s ease;
+    box-sizing: border-box;
 }
 
 .finnex-poster-btn:hover {
@@ -1000,7 +1085,6 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
 }
 
 /* Image Modal */
-
 .finnex-modal {
     display: none;
     position: fixed;
@@ -1055,59 +1139,16 @@ html[dir="rtl"] .back-to-top { right: auto; left: 25px; }
     color: var(--accent-gold);
 }
 
-/* Arabic Version */
-
 html[lang="ar"] .finnex-close-btn {
     right: auto;
     left: 0;
 }
 
-/* Mobile Responsive */
-
 @media (max-width: 768px) {
-
-    .project-finnex {
-        padding: 20px;
-    }
-
-    .finnex-photo {
-        height: 130px;
-    }
-
-    .finnex-stat strong {
-        font-size: 1.4rem;
-    }
-
-    .finnex-award {
-        font-size: 0.75rem;
-    }
-
-    .finnex-modal {
-        padding: 15px;
-    }
-
-    .finnex-modal-content img {
-        max-height: 75vh;
-    }
-}
-
-.finnex-poster-btn {
-    display: block;
-    width: 100%;
-    text-align: center;
-    text-decoration: none !important;
-    border: none !important;
-    background: transparent;
-    color: var(--accent-gold);
-    font-weight: 700;
-    padding: 10px 0;
-    box-sizing: border-box;
-}
-
-.finnex-poster-btn:hover {
-    background: transparent;
-    color: var(--accent-gold);
-    text-decoration: none !important;
-    opacity: 0.7;
-    transform: translateY(-2px);
+    .project-finnex { padding: 20px; }
+    .finnex-photo { height: 130px; }
+    .finnex-stat strong { font-size: 1.4rem; }
+    .finnex-award { font-size: 0.75rem; }
+    .finnex-modal { padding: 15px; }
+    .finnex-modal-content img { max-height: 75vh; }
 }
