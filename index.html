@@ -29,6 +29,7 @@
         <ul class="nav-links">
             <li><a href="#hero" data-ar="من أنا" data-en="About">About</a></li>
             <li><a href="#skills" data-ar="المهارات" data-en="Skills">Skills</a></li>
+            <li><a href="#certifications" data-ar="الشهادات" data-en="Certifications">Certifications</a></li>
             <li><a href="#projects" data-ar="المشاريع" data-en="Projects">Projects</a></li>
             <li><a href="#contact" data-ar="التواصل" data-en="Contact">Contact</a></li>
         </ul>
@@ -46,7 +47,7 @@
 
             <h1 data-ar="أفياء سعد القحطاني" data-en="Afyaa Saad Alqahtani">Afyaa Saad Alqahtani</h1>
 
-            <p class="subtitle" data-ar="نظم معلومات وتحليل الأعمال |  شغوفـة بتطوير الويب" data-en="Information Systems & Business Analytics | Web Development Enthusiast">
+            <p class="subtitle" data-ar="نظم معلومات وتحليل الأعمال | شغوفـة بتطوير الويب" data-en="Information Systems & Business Analytics | Web Development Enthusiast">
                 Information Systems & Business Analytics | Web Development Enthusiast
             </p>
 
@@ -85,7 +86,7 @@
                 <div class="icon">📊</div>
                 <h3 data-ar="تحليل البيانات و BI" data-en="Data & Business Intelligence">Data & Business Intelligence</h3>
                 <div class="skill-chips">
-                    <span>Power BI</span><span>Interactive Dashboards</span><span>Data Visualization</span><span>Business Analytics</span>
+                    <span>Power BI</span><span>Excel</span><span>Spreadsheet Modeling</span><span>Interactive Dashboards</span><span>Data Visualization</span><span>Business Analytics</span>
                 </div>
             </div>
             <div class="skill-card">
@@ -98,121 +99,141 @@
         </div>
     </section>
 
-    <!-- 3. Projects Section -->
+    <!-- 3. Certifications Section -->
+    <section id="certifications" class="certifications-section">
+        <h2 class="section-title" data-ar="الشهادات والاعتمادات" data-en="Certifications & Credentials">Certifications & Credentials</h2>
+
+        <div class="certifications-grid">
+            <div class="cert-card project-card">
+                <div class="finnex-award"
+                     data-ar="McGraw Hill • نوفمبر 2024 • Spreadsheet Modeling (2255)"
+                     data-en="McGraw Hill • Nov 2024 • Spreadsheet Modeling (2255)">
+                    McGraw Hill • Nov 2024 • Spreadsheet Modeling (2255)
+                </div>
+
+                <h3 data-ar="Excel Yellow Belt — المهارات التطبيقية المتوسطة في Excel"
+                    data-en="Excel Yellow Belt — Applied Intermediate Skills in Microsoft Excel">
+                    Excel Yellow Belt — Applied Intermediate Skills in Microsoft Excel
+                </h3>
+
+                <p class="project-desc"
+                   data-ar="شهادة معتمدة من McGraw Hill ضمن مقرر نمذجة الجداول الممتدة (Spreadsheet Modeling - 2255)، تؤكد إتقان المهارات التطبيقية المتوسطة في Microsoft Excel."
+                   data-en="Verified McGraw Hill credential earned alongside Spreadsheet Modeling (2255), demonstrating applied intermediate skills in Microsoft Excel.">
+                    Verified McGraw Hill credential earned alongside Spreadsheet Modeling (2255), demonstrating applied intermediate skills in Microsoft Excel.
+                </p>
+
+                <div class="tech-tags">
+                    <span>Microsoft Excel</span>
+                    <span>Spreadsheet Modeling</span>
+                    <span>McGraw Hill</span>
+                </div>
+
+                <button type="button"
+                        class="project-btn"
+                        onclick="openExcelCertModal()"
+                        data-ar="عرض شهادة Excel 📄"
+                        data-en="View Excel Certificate 📄">
+                    View Excel Certificate 📄
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Projects Section -->
     <section id="projects" class="projects-section">
         <h2 class="section-title" data-ar="أبرز المشاريع" data-en="Featured Projects">Featured Projects</h2>
 
         <div class="projects-grid">
-            
-<!-- FINNEX 2026 Award Winning Project -->
-<div class="project-card project-finnex">
 
-    <div class="finnex-award"
-         data-ar="🏆 أفضل مشروع في تخصص نظم المعلومات الادارية – FINNEX 2026"
-         data-en="🏆 Best MIS Project – FINNEX 2026">
-        🏆 Best Information Systems Project – FINNEX 2026
-    </div>
+            <!-- FINNEX 2026 Award Winning Project -->
+            <div class="project-card project-finnex">
 
-    <h3 data-ar="الفحص الآلي للمحتوى"
-        data-en="Automated Content Pre-Check">
-        Automated Content Pre-Check
-    </h3>
+                <div class="finnex-award"
+                     data-ar="🏆 أفضل مشروع في تخصص نظم المعلومات الادارية – FINNEX 2026"
+                     data-en="🏆 Best MIS Project – FINNEX 2026">
+                    🏆 Best Information Systems Project – FINNEX 2026
+                </div>
 
-    <p class="finnex-date"
-       data-ar="تحدي VR House "
-       data-en="VR House Hackathon Challenge 6">
-        VR House Hackathon Challenge – V04 | November 2026
-    </p>
+                <h3 data-ar="الفحص الآلي للمحتوى"
+                    data-en="Automated Content Pre-Check">
+                    Automated Content Pre-Check
+                </h3>
 
-    <p class="project-desc"
-       data-ar="مشروع جماعي تم تطويره استجابةً لأحد التحديات الواقعية المطروحة من شركة VR House، بهدف أتمتة عملية فحص المحتوى قبل وصوله إلى المراجع البشري، من خلال التحقق من جودة الصور واكتمال الحقول المطلوبة واكتشاف المحتوى المكرر."
-       data-en="Developed as a team project to address a real-world challenge proposed by VR House. The solution automates content validation before human review by checking image quality, missing required fields, and duplicate content.">
-        Developed as a team project to address a real-world challenge proposed by VR House. The solution automates content validation before human review by checking image quality, missing required fields, and duplicate content.
-    </p>
+                <p class="finnex-date"
+                   data-ar="تحدي VR House"
+                   data-en="VR House Hackathon Challenge 6">
+                    VR House Hackathon Challenge – V04 | November 2026
+                </p>
 
-    <p class="project-desc"
-       data-ar="نجح النموذج الأولي في تقليل عدد الطلبات التي تحتاج إلى مراجعة بشرية بنسبة 62.5%، وتوفير 30 دقيقة من وقت المراجعة خلال اختبار تجريبي شمل ثمانية طلبات."
-       data-en="The prototype reduced the review queue by 62.5%, saving 30 minutes of reviewer time in a simulated test of eight submissions.">
-        The prototype reduced the review queue by 62.5%, saving 30 minutes of reviewer time in a simulated test of eight submissions.
-    </p>
+                <p class="project-desc"
+                   data-ar="مشروع جماعي تم تطويره استجابةً لأحد التحديات الواقعية المطروحة من شركة VR House، بهدف أتمتة عملية فحص المحتوى قبل وصوله إلى المراجع البشري، من خلال التحقق من جودة الصور واكتمال الحقول المطلوبة واكتشاف المحتوى المكرر."
+                   data-en="Developed as a team project to address a real-world challenge proposed by VR House. The solution automates content validation before human review by checking image quality, missing required fields, and duplicate content.">
+                    Developed as a team project to address a real-world challenge proposed by VR House. The solution automates content validation before human review by checking image quality, missing required fields, and duplicate content.
+                </p>
 
-    <!-- Project Results -->
-    <div class="finnex-stats">
+                <p class="project-desc"
+                   data-ar="نجح النموذج الأولي في تقليل عدد الطلبات التي تحتاج إلى مراجعة بشرية بنسبة 62.5%، وتوفير 30 دقيقة من وقت المراجعة خلال اختبار تجريبي شمل ثمانية طلبات."
+                   data-en="The prototype reduced the review queue by 62.5%, saving 30 minutes of reviewer time in a simulated test of eight submissions.">
+                    The prototype reduced the review queue by 62.5%, saving 30 minutes of reviewer time in a simulated test of eight submissions.
+                </p>
 
-        <div class="finnex-stat">
-            <strong>62.5%</strong>
-            <span data-ar="تقليل عبء المراجعة"
-                  data-en="Review Queue Reduction">
-                Review Queue Reduction
-            </span>
-        </div>
+                <!-- Project Results -->
+                <div class="finnex-stats">
+                    <div class="finnex-stat">
+                        <strong>62.5%</strong>
+                        <span data-ar="تقليل عبء المراجعة" data-en="Review Queue Reduction">Review Queue Reduction</span>
+                    </div>
+                    <div class="finnex-stat">
+                        <strong data-ar="30 دقيقة" data-en="30 min">30 min</strong>
+                        <span data-ar="وقت المراجعة الذي تم توفيره" data-en="Reviewer Time Saved">Reviewer Time Saved</span>
+                    </div>
+                </div>
 
-        <div class="finnex-stat">
-            <strong data-ar="30 دقيقة"
-                    data-en="30 min">
-                30 min
-            </strong>
-            <span data-ar="وقت المراجعة الذي تم توفيره"
-                  data-en="Reviewer Time Saved">
-                Reviewer Time Saved
-            </span>
-        </div>
+                <!-- Exhibition Photos -->
+                <div class="finnex-gallery">
+                    <button type="button"
+                            class="finnex-photo"
+                            onclick="openFinnexModal('finnex-booth.jpeg')"
+                            aria-label="View exhibition booth">
+                        <img src="finnex-booth.jpeg" alt="FINNEX Exhibition Booth" loading="lazy">
+                    </button>
 
-    </div>
+                    <button type="button"
+                            class="finnex-photo"
+                            onclick="openFinnexModal('finnex-stage.jpeg')"
+                            aria-label="View FINNEX stage">
+                        <img src="finnex-stage.jpeg" alt="FINNEX 2026 Stage" loading="lazy">
+                    </button>
+                </div>
 
-    <!-- Exhibition Photos -->
-    <div class="finnex-gallery">
+                <div class="tech-tags">
+                    <span>Process Automation</span>
+                    <span>Business Analysis</span>
+                    <span>Content Validation</span>
+                    <span>Digital Innovation</span>
+                </div>
 
-        <button type="button"
-                class="finnex-photo"
-                onclick="openFinnexModal('finnex-booth.jpeg')"
-                aria-label="View exhibition booth">
-            <img src="finnex-booth.jpeg"
-                 alt="FINNEX Exhibition Booth"
-                 loading="lazy">
-        </button>
+                <!-- Certificate & Poster -->
+                <div class="finnex-actions">
+                    <button type="button"
+                            class="project-btn"
+                            onclick="openFinnexModal('finnex-certificate.jpeg')"
+                            data-ar="عرض شهادة الفوز 🏆"
+                            data-en="View Award Certificate 🏆">
+                        View Award Certificate 🏆
+                    </button>
 
-        <button type="button"
-                class="finnex-photo"
-                onclick="openFinnexModal('finnex-stage.jpeg')"
-                aria-label="View FINNEX stage">
-            <img src="finnex-stage.jpeg"
-                 alt="FINNEX 2026 Stage"
-                 loading="lazy">
-        </button>
+                    <a href="finnex-poster.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="finnex-poster-btn"
+                       data-ar="عرض بوستر المشروع ↗"
+                       data-en="View Project Poster ↗">
+                        View Project Poster ↗
+                    </a>
+                </div>
+            </div>
 
-    </div>
-
-    <div class="tech-tags">
-        <span>Process Automation</span>
-        <span>Business Analysis</span>
-        <span>Content Validation</span>
-        <span>Digital Innovation</span>
-    </div>
-
-    <!-- Certificate & Poster -->
-    <div class="finnex-actions">
-
-        <button type="button"
-                class="project-btn"
-                onclick="openFinnexModal('finnex-certificate.jpeg')"
-                data-ar="عرض شهادة الفوز 🏆"
-                data-en="View Award Certificate 🏆">
-            View Award Certificate 🏆
-        </button>
-
-        <a href="finnex-poster.pdf"
-   target="_blank"
-   rel="noopener noreferrer"
-   class="finnex-poster-btn"
-   data-ar="عرض بوستر المشروع ↗"
-   data-en="View Project Poster ↗">
-    View Project Poster ↗
-</a>
-
-    </div>
-
-</div>
             <!-- Qandeel -->
             <div class="project-card project-qandeel">
                 <div class="project-header">
@@ -225,12 +246,12 @@
                 <p class="project-desc"
                    data-ar="موقع إلكتروني تم تطويره بالكامل لخدمة مبادرة قنديل التعليمية والتربوية، يتضمن مؤشر دعم تفاعلي لحساب التبرعات وإحصائيات المبادرة."
                    data-en="A fully developed website serving the Qandeel educational initiative, featuring an interactive donation tracker and initiative statistics.">
-                   A fully developed website serving the Qandeel educational initiative, featuring an interactive donation tracker and initiative statistics.
+                    A fully developed website serving the Qandeel educational initiative, featuring an interactive donation tracker and initiative statistics.
                 </p>
 
                 <div class="tech-tags">
                     <span>HTML / CSS</span>
-                    <span>JavaScript </span>
+                    <span>JavaScript</span>
                     <span>UI/UX Design</span>
                 </div>
 
@@ -278,10 +299,11 @@
             <div id="certModal" class="cert-modal">
                 <div class="cert-modal-content">
                     <span class="cert-close-btn" onclick="closeCertModal()">&times;</span>
-                    <img src="أفياء بنت سعد القحطاني.png" alt="Certificate" class="cert-img">
+                    <img src="أفياء بنت سعد القحطاني.png" alt="Certificate" class="cert-img">
                 </div>
             </div>
-<!-- Unistore -->
+
+            <!-- Unistore -->
             <div class="project-card project-unistore">
                 <div class="project-header">
                     <div class="project-brand">
@@ -293,13 +315,13 @@
                 <p class="project-desc"
                    data-ar="منصة إلكترونية تم تطويرها كـ مشروع جماعي تتيح للطلاب بيع وتأجير المستلزمات والكتب الدراسية المستعملة فيما بينهم بأسعار مناسبة."
                    data-en="An e-commerce platform developed as a team project enabling students to buy, sell, and rent used study materials at affordable prices.">
-                   An e-commerce platform developed as a team project enabling students to buy, sell, and rent used study materials at affordable prices.
+                    An e-commerce platform developed as a team project enabling students to buy, sell, and rent used study materials at affordable prices.
                 </p>
 
                 <div class="tech-tags">
-                    <span>HTML / CSS </span>
-                    <span> JavaScript</span>
-                    <span> E-Commerce </span>
+                    <span>HTML / CSS</span>
+                    <span>JavaScript</span>
+                    <span>E-Commerce</span>
                 </div>
 
                 <div class="project-links">
@@ -312,7 +334,7 @@
         </div>
     </section>
 
-    <!-- 4. Contact Section -->
+    <!-- 5. Contact Section -->
     <section id="contact" class="contact-section">
         <img src="YOU DREAM IT.png" alt="Contact Icon" class="contact-main-icon puzzle-img">
 
@@ -327,7 +349,7 @@
                class="contact-btn"
                data-ar="واتس اب مباشر"
                data-en="Direct WhatsApp">
-               Direct WhatsApp
+                Direct WhatsApp
             </a>
             <a href="mailto:Afiasaad16@gmail.com" class="contact-btn">Afiasaad16@gmail.com</a>
             <a href="tel:0553647511" class="contact-btn">0553647511</a>
@@ -348,27 +370,44 @@
         </p>
     </footer>
 
-<!-- FINNEX Image Modal -->
-<div id="finnexModal" class="finnex-modal">
-
-    <div class="finnex-modal-content">
-
-        <button type="button"
-                class="finnex-close-btn"
-                onclick="closeFinnexModal()"
-                aria-label="Close image">
-            &times;
-        </button>
-
-        <img id="finnexModalImage"
-             alt="FINNEX Project Image">
-
+    <!-- Excel Certificate Modal -->
+    <div id="excelCertModal" class="cert-modal">
+        <div class="cert-modal-content">
+            <button type="button" class="cert-close-btn" onclick="closeExcelCertModal()" aria-label="Close certificate">&times;</button>
+            <img src="excel-yellow-belt.jpg" alt="McGraw Hill Excel Yellow Belt Certificate" class="cert-img">
+        </div>
     </div>
 
-</div>
+    <!-- FINNEX Image Modal -->
+    <div id="finnexModal" class="finnex-modal">
+        <div class="finnex-modal-content">
+            <button type="button"
+                    class="finnex-close-btn"
+                    onclick="closeFinnexModal()"
+                    aria-label="Close image">
+                &times;
+            </button>
+            <img id="finnexModalImage" alt="FINNEX Project Image">
+        </div>
+    </div>
 
     <!-- JS -->
     <script src="script.js"></script>
-    
+    <script>
+        function openExcelCertModal() {
+            const modal = document.getElementById("excelCertModal");
+            if (modal) modal.classList.add("show");
+        }
+        function closeExcelCertModal() {
+            const modal = document.getElementById("excelCertModal");
+            if (modal) modal.classList.remove("show");
+        }
+        document.getElementById("excelCertModal")?.addEventListener("click", (e) => {
+            if (e.target.id === "excelCertModal") closeExcelCertModal();
+        });
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") closeExcelCertModal();
+        });
+    </script>
 </body>
 </html>
